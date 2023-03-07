@@ -1,0 +1,23 @@
+{
+  "name": "tiling-assistant.wiki",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cspell *.md"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Leleat/Tiling-Assistant.wiki.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Leleat/Tiling-Assistant.wiki/issues"
+  },
+  "homepage": "https://github.com/Leleat/Tiling-Assistant.wiki#readme",
+  "devDependencies": {
+    "cspell": "^6.28.0"
+  }
+}
